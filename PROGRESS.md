@@ -30,6 +30,8 @@
 - 2026-12-13: Exact version pins in requirements.txt (transformers 5.27.1, datasets 5.2.0,
   sentencepiece 0.2.3, sacrebleu 2.6.0, pandas 3.1.2). torch not pinned there:
   Kaggle keeps its GPU build; locally use the CPU build (torch 2.15.0).
+- 2026-12-13: Repo will be public so Kaggle can clone it without a token. Nothing secret
+  or data goes in git.
 
 ## Open items
 - Create a Hugging Face account and accept the FLORES+ terms (gated dataset).
