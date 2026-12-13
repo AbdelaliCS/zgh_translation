@@ -2,7 +2,8 @@
 
 ## Current status
 - **Phase:** 1 (Baseline)
-- **Next step:** Phase 1, step 2: translate + score scripts for the baseline
+- **Next step:** Phase 1, step 2: time `translate.py --limit 50` locally, then decide
+  local CPU vs Kaggle for the full baseline
 
 ## Scores (FLORES+ devtest)
 | Model | eng→zgh chrF++ | eng→zgh BLEU | zgh→eng chrF++ | zgh→eng BLEU |
@@ -40,6 +41,9 @@
   Kaggle keeps its GPU build; locally use the CPU build (torch 2.15.0).
 - 2026-12-13: Repo is public so Kaggle can clone it without a token. Nothing secret
   or data goes in git. Commits use the GitHub noreply email (history rewritten once).
+- 2026-12-13: Eval settings, fixed for all models: beam size 4, max 256 new tokens,
+  references scored as downloaded (no normalization), chrF++ = sacrebleu CHRF(word_order=2).
+  Only full-set scores go into reports/scores.csv.
 - 2026-12-13: ⴻ (schwa, short "e") is legitimate: keep it in data, don't treat as error.
   NLLB's tokenizer knows it.
 - 2026-12-13: ⵒ (yap) is ignored: too rare to matter (13 uses in FLORES), even though
