@@ -35,6 +35,11 @@
 - 2026-12-13: Kaggle environment check (Phase 0, step 3) postponed. `kaggle/check_env.ipynb`
   is ready; run it before (or as the first cell of) the first Kaggle GPU job.
 
+## Data sources
+| Source | HF id / URL | License | Use | Status |
+|---|---|---|---|---|
+| FLORES+ (eng_Latn, zgh_Tfng) | openlanguagedata/flores_plus (gated, auto-approve) | CC BY-SA 4.0 | dev = validation, devtest = final eval only | script written |
+
 ## Open items
 - Run `kaggle/check_env.ipynb` on Kaggle: confirm Kaggle's Python is >= 3.11 and the
   pinned packages install on top of its GPU torch.
