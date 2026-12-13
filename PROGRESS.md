@@ -1,8 +1,8 @@
 # Progress log
 
 ## Current status
-- **Phase:** 0 (Setup)
-- **Next step:** Phase 0, step 3: run `scripts/check_env.py` on Kaggle (GPU)
+- **Phase:** 1 (Baseline)
+- **Next step:** Phase 1, step 1: download FLORES+ eng + zgh (dev, devtest) to `data/raw/flores_plus/`
 
 ## Scores (FLORES+ devtest)
 | Model | eng→zgh chrF++ | eng→zgh BLEU | zgh→eng chrF++ | zgh→eng BLEU |
@@ -30,9 +30,13 @@
 - 2026-12-13: Exact version pins in requirements.txt (transformers 5.27.1, datasets 5.2.0,
   sentencepiece 0.2.3, sacrebleu 2.6.0, pandas 3.1.2). torch not pinned there:
   Kaggle keeps its GPU build; locally use the CPU build (torch 2.15.0).
-- 2026-12-13: Repo will be public so Kaggle can clone it without a token. Nothing secret
-  or data goes in git.
+- 2026-12-13: Repo is public so Kaggle can clone it without a token. Nothing secret
+  or data goes in git. Commits use the GitHub noreply email (history rewritten once).
+- 2026-12-13: Kaggle environment check (Phase 0, step 3) postponed. `kaggle/check_env.ipynb`
+  is ready; run it before (or as the first cell of) the first Kaggle GPU job.
 
 ## Open items
+- Run `kaggle/check_env.ipynb` on Kaggle: confirm Kaggle's Python is >= 3.11 and the
+  pinned packages install on top of its GPU torch.
 - Create a Hugging Face account and accept the FLORES+ terms (gated dataset).
   Needed before Phase 1.
