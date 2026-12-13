@@ -1,0 +1,13 @@
+# Python packages for this project. Exact versions so scores are comparable
+# between Kaggle and local runs. Checked 2026-12-13: these resolve together
+# and support Python 3.11-3.13.
+#
+# torch is NOT listed on purpose:
+#   - Kaggle already has a GPU build installed; installing it here could replace it.
+#   - Locally, install the CPU build separately (see PROGRESS.md / README steps).
+
+transformers==5.27.1   # NLLB model + tokenizer, training loop (Seq2SeqTrainer)
+datasets==5.2.0        # downloading/loading HF datasets (FLORES+, OLDI Seed, ...)
+sentencepiece==0.2.3   # NLLB's tokenizer is SentencePiece-based
+sacrebleu==2.6.0       # chrF++ and BLEU scores
+pandas==3.1.2          # tables for cleaning reports and inspection

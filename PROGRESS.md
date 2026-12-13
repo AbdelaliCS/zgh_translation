@@ -2,7 +2,8 @@
 
 ## Current status
 - **Phase:** 0 (Setup)
-- **Next step:** Phase 0, step 2: `requirements.txt` + local virtual environment
+- **Next step:** Phase 0, step 2: user runs the venv setup + `scripts/check_env.py`
+  locally; then the same check on Kaggle (step 3)
 
 ## Scores (FLORES+ devtest)
 | Model | eng→zgh chrF++ | eng→zgh BLEU | zgh→eng chrF++ | zgh→eng BLEU |
@@ -24,6 +25,9 @@
 - 2026-12-13: Project lives outside OneDrive (venv and data files would make OneDrive
   sync constantly). GitHub is the backup for code; the venv goes in `.venv/` inside
   the project.
+- 2026-12-13: Exact version pins in requirements.txt (transformers 5.27.1, datasets 5.2.0,
+  sentencepiece 0.2.3, sacrebleu 2.6.0, pandas 3.1.2). torch not pinned there:
+  Kaggle keeps its GPU build; locally use the CPU build (torch 2.15.0).
 
 ## Open items
 - Create a Hugging Face account and accept the FLORES+ terms (gated dataset).
