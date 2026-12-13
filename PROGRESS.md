@@ -2,8 +2,7 @@
 
 ## Current status
 - **Phase:** 0 (Setup)
-- **Next step:** Phase 0, step 2: user runs the venv setup + `scripts/check_env.py`
-  locally; then the same check on Kaggle (step 3)
+- **Next step:** Phase 0, step 3: run `scripts/check_env.py` on Kaggle (GPU)
 
 ## Scores (FLORES+ devtest)
 | Model | eng→zgh chrF++ | eng→zgh BLEU | zgh→eng chrF++ | zgh→eng BLEU |
@@ -14,6 +13,9 @@
 - 2026-12-13: Phase 0, step 1: project skeleton (folders, CLAUDE.md, .gitignore, this log), git repo initialized.
 - 2026-12-13: Pushed to GitHub (AbdelaliCS/zgh_translation, private).
 - 2026-12-13: Project moved out of OneDrive to `C:\Users\itsab\code\tamazight`.
+- 2026-12-13: Phase 0, step 2: local `.venv` + requirements installed; `check_env.py` passes.
+  NLLB knows `tzm_Tfng` (id 256186); sample `ⴰⵣⵓⵍ, ⵜⴰⵎⴰⵣⵉⵖⵜ` tokenizes with 0 `<unk>`
+  as `▁ⴰⵣ | ⵓⵍ | , | ▁ⵜⴰ | ⵎⴰⵣⵉⵖⵜ`.
 
 ## Decisions
 - 2026-12-13: Local machine (Python 3.13.3, no GPU) is for editing and CPU-only
