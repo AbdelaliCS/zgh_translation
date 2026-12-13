@@ -20,6 +20,8 @@ between English and Standard Moroccan Tamazight (zgh), written in IRCAM Tifinagh
 
 ## Environment
 - Local: Windows 11, Python 3.13.3, no GPU. Local = editing + CPU-only data work.
+- Project folder: `C:\Users\itsab\code\tamazight` (deliberately outside OneDrive).
+  GitHub: AbdelaliCS/zgh_translation (private).
 - GPU work (eval of full models, training) runs on Kaggle.
 - Code lives in a GitHub repo; Kaggle notebooks clone it and call `scripts/`.
 - Release target: research use only (non-commercial data sources are acceptable,

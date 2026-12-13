@@ -11,6 +11,8 @@
 
 ## Done
 - 2026-12-13: Phase 0, step 1: project skeleton (folders, CLAUDE.md, .gitignore, this log), git repo initialized.
+- 2026-12-13: Pushed to GitHub (AbdelaliCS/zgh_translation, private).
+- 2026-12-13: Project moved out of OneDrive to `C:\Users\itsab\code\tamazight`.
 
 ## Decisions
 - 2026-12-13: Local machine (Python 3.13.3, no GPU) is for editing and CPU-only
@@ -19,6 +21,9 @@
 - 2026-12-13: Release is for research use only, so non-commercial data sources are allowed.
   Licenses still get recorded per source.
 - 2026-12-13: Data and model files stay out of git (see .gitignore).
+- 2026-12-13: Project lives outside OneDrive (venv and data files would make OneDrive
+  sync constantly). GitHub is the backup for code; the venv goes in `.venv/` inside
+  the project.
 
 ## Open items
 - Create a Hugging Face account and accept the FLORES+ terms (gated dataset).
