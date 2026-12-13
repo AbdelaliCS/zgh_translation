@@ -40,6 +40,10 @@
   Kaggle keeps its GPU build; locally use the CPU build (torch 2.15.0).
 - 2026-12-13: Repo is public so Kaggle can clone it without a token. Nothing secret
   or data goes in git. Commits use the GitHub noreply email (history rewritten once).
+- 2026-12-13: ⴻ (schwa, short "e") is legitimate: keep it in data, don't treat as error.
+  NLLB's tokenizer knows it.
+- 2026-12-13: ⵒ (yap) is ignored: too rare to matter (13 uses in FLORES), even though
+  NLLB can't produce it.
 - 2026-12-13: Kaggle environment check (Phase 0, step 3) postponed. `kaggle/check_env.ipynb`
   is ready; run it before (or as the first cell of) the first Kaggle GPU job.
 
@@ -49,8 +53,7 @@
 | FLORES+ (eng_Latn, zgh_Tfng) | openlanguagedata/flores_plus (gated, auto-approve) | CC BY-SA 4.0 | dev = validation, devtest = final eval only | downloaded 2026-12-13 |
 
 ## Open items
-- Phase 3 decision: what to do with chars NLLB can't encode (curly quotes/dashes →
-  ASCII? ⵒ → ?). Ask the user about ⵒ and ⴻ usage in IRCAM orthography.
+- Phase 3 decision: what to do with curly quotes/dashes NLLB can't encode (→ ASCII?).
 - Run `kaggle/check_env.ipynb` on Kaggle: confirm Kaggle's Python is >= 3.11 and the
   pinned packages install on top of its GPU torch.
 - Create a Hugging Face account and accept the FLORES+ terms (gated dataset).
