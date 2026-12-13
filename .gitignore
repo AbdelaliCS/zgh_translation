@@ -1,0 +1,28 @@
+# Data and model files: too big for git, and re-creatable from scripts
+data/raw/*
+data/clean/*
+!data/raw/.gitkeep
+!data/clean/.gitkeep
+models/
+checkpoints/
+outputs/
+*.safetensors
+*.bin
+*.pt
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets (HF / Kaggle tokens)
+.env
+kaggle.json
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
